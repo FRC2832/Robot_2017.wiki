@@ -6,7 +6,7 @@ This contains a variety of information, helpful for getting set up for FRC progr
 
 * If you need help with the syntax used in editing this wiki, [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) is a good source.
 
-An additional source of useful information is the [Programaming Documentation Index](https://drive.google.com/open?id=10KnAmISf4dd6-YpYMGBR4Vk2atObbeJyk_uRU-x6q2M) (on Programming Google Drive)
+An additional source of useful information is the [Programming Documentation Index](https://drive.google.com/open?id=10KnAmISf4dd6-YpYMGBR4Vk2atObbeJyk_uRU-x6q2M) (on Programming Google Drive)
 
 ### Table of Contents
 [Getting Started](#gs)
