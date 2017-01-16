@@ -25,16 +25,20 @@ If you need help with the syntax used in editing this wiki, [here](https://githu
 <a name="gs">
 # Getting Started
 
-* [Installing Eclipse and WPILib](https://goo.gl/Tes2Wb) - the best, most efficient, most sensible, and most thorough method
+* [Installing Eclipse and WPILib](https://goo.gl/Tes2Wb) - the best, most efficient, most sensible, and most thorough method (according to Dillan)
 
 * [Download FRC Update Suite](http://wpilib.screenstepslive.com/s/4485/m/13809/l/144150-installing-the-frc-2016-update-suite-all-languages)
 
-* [Download GRIP (Optional)](https://github.com/WPIRoboticsProjects/GRIP/releases)
+* [Download GRIP Vision Processing Tool (Optional)](https://github.com/WPIRoboticsProjects/GRIP/releases)
 
 ### WPILib
 WPILib is an FRC-supplied library that provides us with a variety of classes and structures with which we can interface with the robot. Without this library, our robot-specific code will not compile.
 
 If you completed Eclipse and WPI install above then you're all set, otherwise WPILib can be installed through Eclipse. Simply select *`Help > Install New Software > Add`*, then enter http://first.wpi.edu/FRC/roborio/release/eclipse/ within the location box. Enter a meaningful name like "FRC Plugins" in the name box.
+
+From within Eclipse it is possible to access help explaining the functions and syntax for WPILib.  If this isn't sufficient you can also access the 
+[Full WPILib Javadoc](http://first.wpi.edu/FRC/roborio/release/docs/java/index.html)
+
 ***
 <a name="ug">
 # Using GitHub
@@ -66,7 +70,7 @@ Click next through all the other prompts and finish.
 ### Editing and Committing and Pushing
 The repository branch [master] should now appear in *`Git Repositories`*. What you will edit is the "Working Tree", which you can theoretically store anywhere on your computer. However, it is much easier to use the Package Explorer tab to edit, because it allows you to create new classes and such, although you certainly can not use Package Explorer if you wish.
 
-When you have finished your edits, you need to two things eventually, commit, pull/fetch and push. Commit saves changes to your local version of the repository. It is good practice before committing or pushing to do a "Fetch" or a "Pull", available from the Right Click menu in Git Repositories over the highest-level file. This updates the local copy with any new changes in the online version before you try to save yours, in case there are conflict. It should make you fetch before committing, but it is still good practice to do it yourself.  Pushing then syncs the local changes into GitHub. 
+When you have finished your edits (and tested successfully!), you need to three things eventually: commit, pull/fetch and push. Commit saves changes to your local version of the repository. A "Fetch" or "Pull", available from the Right-Click menu in Git Repositories over the highest-level file, updates the local copy with any new changes in the online version before you try to save yours, in case there are conflicts. It should make you fetch before committing, but it is still good practice to do it yourself.  Pushing then syncs the local changes into GitHub. 
 
 
 ***
@@ -116,9 +120,9 @@ float num_in_float = (float)(num);
 ```
 <a name="pc">
 #Programming Cheatsheet
-[Full WPILib Javadoc](http://first.wpi.edu/FRC/roborio/release/docs/java/index.html)
+
 ### Command Based Programming
-Team 2832 current used the Command-Based Programming model. [This is the main FRC site with information on it.]
+Team 2832 currently used the Command-Based Programming model. [This is the main FRC site with information on it.]
 (http://wpilib.screenstepslive.com/s/4485/m/13809/l/599732-what-is-command-based-programming)
 
 ###Base Classes
