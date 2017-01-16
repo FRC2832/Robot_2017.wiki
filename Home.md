@@ -1,8 +1,12 @@
 Welcome to the Robot_2017 wiki!
 
-Individual pages are found in the sidebar on the right. You can add pages as necessary, major edits should be reviewed with Programming Squad first. 
+This contains a variety of information, helpful for getting set up for FRC programming and throughout the season.
 
-If you need help with the syntax used in editing this wiki, [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) is a good source.
+* Individual pages are found in the sidebar on the right. You can add pages as necessary, major edits should be reviewed with Programming Squad first. 
+
+* If you need help with the syntax used in editing this wiki, [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) is a good source.
+
+An additional source of useful information is the Programaming [Documentation Index (on Programming Google Drive)](https://drive.google.com/open?id=10KnAmISf4dd6-YpYMGBR4Vk2atObbeJyk_uRU-x6q2M)
 
 ### Table of Contents
 [Getting Started](#gs)
@@ -122,7 +126,7 @@ float num_in_float = (float)(num);
 #Programming Cheatsheet
 
 ### Command Based Programming
-Team 2832 currently used the Command-Based Programming model. [This is the main FRC site with information on it.]
+Team 2832 currently used the Command-Based Programming model. [The detailed FRC reference is here.]
 (http://wpilib.screenstepslive.com/s/4485/m/13809/l/599732-what-is-command-based-programming)
 
 ###Base Classes
