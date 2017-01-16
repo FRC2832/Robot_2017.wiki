@@ -70,7 +70,7 @@ Click next through all the other prompts and finish.
 ### Editing and Committing and Pushing
 The repository branch [master] should now appear in *`Git Repositories`*. What you will edit is the "Working Tree", which you can theoretically store anywhere on your computer. However, it is much easier to use the Package Explorer tab to edit, because it allows you to create new classes and such, although you certainly can not use Package Explorer if you wish.
 
-When you have finished your edits (and tested successfully!), you need to three things eventually: commit, pull/fetch and push. Commit saves changes to your local version of the repository. A "Fetch" or "Pull", available from the Right-Click menu in Git Repositories over the highest-level file, updates the local copy with any new changes in the online version before you try to save yours, in case there are conflicts. It should make you fetch before committing, but it is still good practice to do it yourself.  Pushing then syncs the local changes into GitHub. 
+When you have finished your edits (and tested successfully!), you need to do three things eventually: commit, pull/fetch and push. Commit saves changes to your local version of the repository. A "Fetch" or "Pull", available from the Right-Click menu in Git Repositories over the highest-level file, updates the local copy with any new changes in the online version before you try to save yours, in case there are conflicts. It should make you fetch before committing, but it is still good practice to do it yourself.  Pushing then syncs the local changes into GitHub. 
 
 
 ***
@@ -202,4 +202,4 @@ Pass: FRC
 try username FRC if it doesn't work
 or warriors 2832
 
-[Documentation Index (on Programming Google Drive)](https://drive.google.com/open?id=129n5-PtEpwrJtYo9I2cBDZYuN_zOpX9VONRMFJ_N6Aw)
+[Documentation Index (on Programming Google Drive)](https://drive.google.com/open?id=10KnAmISf4dd6-YpYMGBR4Vk2atObbeJyk_uRU-x6q2M)
