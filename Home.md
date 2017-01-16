@@ -43,11 +43,9 @@ The GitHub website is fairly self-explanatory, but there are some things you sho
 ## Issues
 The issues tab (To the right of the Code tab) contains issues. "Issues" is a catch-all term for bugs, enhancements, suggestions, to-dos, and discussion.
 
-We have not determined our use for the GitHub Issues tracking, but feel free to take a look at it.  It could be a way to record work assignments and progress.
+We have not determined our use for the GitHub Issues tracking, but feel free to take a look.  It could be a way to record work assignments and progress.
 
 If you have an idea for something cool or notice a bug, feel free to create an issue. Just be descriptive in writing about it. Issues can also in theory be made if there is a problem with this wiki. (A page is confusing, or seems to be missing stuff, and you don't know how to fix it). Although it may be better in this case to simply talk to someone about getting it fixed.
-
-This tab should really be the first place you look for something to do if you're bored. In fact, you should look at the issues tab anyway every time you're about to work. Feel free to comment just suggestions or ideas too!
 
 Finally, if you see an issue and you want to help but don't know how, please ask someone else and they should be glad to help you learn!
 
@@ -66,7 +64,7 @@ Finally, to copy this into Package Manager, right click on the Project, (Robot_2
 
 Click next through all the other prompts and finish.
 ### Editing and Committing and Pushing
-The repository brance [master] should now appear in *`Git Repositories`*. What you will edit is the "Working Tree", which you can theoretically store anywhere on your computer. However, it is much easier to use the Package Explorer tab to edit, because it allows you to create new classes and such, although you certainly can not use Package Explorer if you wish.
+The repository branch [master] should now appear in *`Git Repositories`*. What you will edit is the "Working Tree", which you can theoretically store anywhere on your computer. However, it is much easier to use the Package Explorer tab to edit, because it allows you to create new classes and such, although you certainly can not use Package Explorer if you wish.
 
 When you have finished your edits, you need to two things eventually, commit, pull/fetch and push. Commit saves changes to your local version of the repository. It is good practice before committing or pushing to do a "Fetch" or a "Pull", available from the Right Click menu in Git Repositories over the highest-level file. This updates the local copy with any new changes in the online version before you try to save yours, in case there are conflict. It should make you fetch before committing, but it is still good practice to do it yourself.  Pushing then syncs the local changes into GitHub. 
 
@@ -119,13 +117,18 @@ float num_in_float = (float)(num);
 <a name="pc">
 #Programming Cheatsheet
 [Full WPILib Javadoc](http://first.wpi.edu/FRC/roborio/release/docs/java/index.html)
+### Command Based Programming
+Team 2832 current used the Command-Based Programming model. [This is the main FRC site with information on it.]
+(http://wpilib.screenstepslive.com/s/4485/m/13809/l/599732-what-is-command-based-programming)
 
 ###Base Classes
-[Robot.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2016/Robot.java): The "main" class for the robot. Contains initiation and periodic functions. If you want something to always happen at the start of teleop/autonomous/robot boot, it goes here.
+Note - the links may not work if the code has not been created yet.
 
-[RobotMap.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2016/RobotMap.java): The "map" of all of the robot's hardware components. When we are adding a new wheel, sensor, etc. to the robot we need to instantiate it in this class. Making these components public allows us to access them via `RobotMap.componentName`.
+[Robot.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2017/Robot.java): The "main" class for the robot. Contains initiation and periodic functions. If you want something to always happen at the start of teleop/autonomous/robot boot, it goes here.
 
-[OI.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2016/OI.java): Contains code related to the SmartDashboard and Gamepad. Mostly use this to add new data to the SmartDashboard.
+[RobotMap.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2017/RobotMap.java): The "map" of all of the robot's hardware components. When we are adding a new wheel, sensor, etc. to the robot we need to instantiate it in this class. Making these components public allows us to access them via `RobotMap.componentName`.
+
+[OI.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2017/OI.java): Contains code related to the SmartDashboard and Gamepad. Mostly use this to add new data to the SmartDashboard.
 
 ###Commands
 Commands are WPILib's way of doing "actions". Commands can be run in a set sequence or at the same time in either autonomous or teleop functions, meaning that if we use Commands correctly autonomous will simply be a list of instructions. Commands follow the following pattern:
@@ -173,7 +176,7 @@ The incoming data is just spread bare all over the screen though. Then, we must 
 To make the SFX dashboard open up automatically with the Driver Station instead of the Smart Dashboard, follow the instructions [Here](http://wpilib.screenstepslive.com/s/4485/m/26401/l/255410-setting-sfx-to-launch-with-the-ds), and undo them to change back. It is essentially just changing the path defined in the FRC DS Data Storage.ini file in C:\Users\<Your Name>\Public\Public Documents\FRC to sfx.jar or SmartDashboard.jar.
 
 <a name="zz">
-###Arduino/Plugin for Eclipse
+###Arduino/Plugin for Eclipse (used in 2016 to control LED lights on robot.  2017 use is not decided yet).
    It will probably be easier to just go to https://www.arduino.cc/en/Main/Software and install the software. Once installed, go to sketch, include library, and manage libraries. Search for Adafruit Neopixel and install it. Next, return to sketch, include library, and add a zip library. Navigate to your git directory and open ROBOT_2016_LIGHTS, select CAN_BUS_SHIELD-master.zip. To push the code, go to tools, port, and select the port the arduino is plugged in on if it is not already selected. Click the upload button to push to arduino.
 
 For installing the arduino plugin: Go to help/install new software. Then, paste this link, http://www.baeyens.it/eclipse/nightly Procede to install everything and accept when requested. To add a board go into project preferences/arduino. It will likely be COM3 or COM4 depending on usb port. You can proceed to create a new project under new project/arduino sketch or import one form GitHub. When you want to push to the board you can click upload sketch and agree to build before uploading.
