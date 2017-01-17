@@ -70,7 +70,7 @@ Select the branches you want to copy locally, probably just "master" to start, u
 
 Use default options in final page of pop-up and click "Finish".
 
-You can also log into your GitHub account and store the account in Eclipse at the bottom of this page if you choose, you don't have to now, but you will when you commit for the first time. (Note by Mr. Zobel: I don't understand this sentence.)
+You can also log into your GitHub account and store the account in Eclipse at the bottom of this page if you choose, you don't have to now, but you will when you commit for the first time. **(Note by Mr. Zobel: I don't understand this sentence.)**
 
 Finally, to copy this into Package Manager, right click on the Project, (Robot_2017), and click on "Import Project", then make sure Robot_2017 is checked and "Import Existing Project", then it should be in the Package Explorer tab.
 
