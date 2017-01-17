@@ -62,11 +62,15 @@ NOTE: This wiki does not endorse the GitHub client, although you can feel free t
 ### Setting it up
 First, go to *`Window > Perspective > Open Perspective > Other > Git`* and click to open the Git perspective. A tab opens with options displayed on screen.
 
-Next, go to *`Window > Show View > Package Explorer`* and click to open it. It will place it somewhere on your screen. I recommend dragging it next to he *`Git Repositories`* tab to combine them.
+Next, go to *`Window > Show View > Package Explorer`* and click to open it. It will place it somewhere on your screen. I recommend dragging it next to the *`Git Repositories`* tab to combine them.
 
-Finally, click back to the *'Git Repositories'* tab. To use this repository (Robot_2017) click on the middle folder icon in the very top of the *`Git Repositories`* tab which should be something like "Clone Git Repository". In the top box, enter the URL of the repository (https://github.com/FRC2832/Robot_2017.git), which should also be available to copy directly to clipboard at the top of the *`Code`* tab of GitHub. 
+Finally, click back to the *'Git Repositories'* tab. To link a repository click on the middle folder icon of the options in the *`Git Repositories`* tab, which should be something like "Clone Git Repository". In the top box, enter the URL of the repository (e.g. https://github.com/FRC2832/Robot_2017.git), which should also be available to copy from the browser address bar when the *`Code`* tab of GitHub repository is selected. Click "Next".
 
-You can also log into your GitHub account and store the account in Eclipse at the bottom of this page if you choose, you don't have to now, but you will when you commit for the first time.
+Select the branches you want to copy locally, probably just "master" to start, unless you are working on the other branches.  Click "Next".
+
+Use default options in final page of pop-up and click "Finish".
+
+You can also log into your GitHub account and store the account in Eclipse at the bottom of this page if you choose, you don't have to now, but you will when you commit for the first time. (Note by Mr. Zobel: I don't understand this sentence.)
 
 Finally, to copy this into Package Manager, right click on the Project, (Robot_2017), and click on "Import Project", then make sure Robot_2017 is checked and "Import Existing Project", then it should be in the Package Explorer tab.
 
