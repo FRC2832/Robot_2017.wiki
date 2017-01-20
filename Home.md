@@ -136,9 +136,9 @@ Note - the links may not work if the code has not been created yet.
 
 [Robot.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2016/Robot.java): The "main" class for the robot. Contains initiation and periodic functions. If you want something to always happen at the start of teleop/autonomous/robot boot, it goes here.
 
-[RobotMap.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2017/RobotMap.java): The "map" of all of the robot's hardware components. When we are adding a new wheel, sensor, etc. to the robot we need to instantiate it in this class. Making these components public allows us to access them via `RobotMap.componentName`.
+[RobotMap.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2016/RobotMap.java): The "map" of all of the robot's hardware components. When we are adding a new wheel, sensor, etc. to the robot we need to instantiate it in this class. Making these components public allows us to access them via `RobotMap.componentName`.
 
-[OI.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2017/OI.java): Contains code related to the SmartDashboard and Gamepad. Mostly use this to add new data to the SmartDashboard.
+[OI.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2016/OI.java): Contains code related to the SmartDashboard and Gamepad. Mostly use this to add new data to the SmartDashboard.
 
 ###Commands
 Commands are WPILib's way of doing "actions". Commands can be run in a set sequence or at the same time in either autonomous or teleop functions, meaning that if we use Commands correctly autonomous will simply be a list of instructions. Commands follow the following pattern:
