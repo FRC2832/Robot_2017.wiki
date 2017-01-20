@@ -64,13 +64,11 @@ First, go to *`Window > Perspective > Open Perspective > Other > Git`* and click
 
 Next, go to *`Window > Show View > Package Explorer`* and click to open it. It will place it somewhere on your screen. I recommend dragging it next to the *`Git Repositories`* tab to combine them.
 
-Finally, click back to the *'Git Repositories'* tab. To link a repository click on the middle folder icon of the options in the *`Git Repositories`* tab, which should be something like "Clone Git Repository". In the top box, enter the URL of the repository (e.g. https://github.com/FRC2832/Robot_2017.git), which should also be available to copy from the browser address bar when the *`Code`* tab of GitHub repository is selected. Click "Next".
+Finally, click back to the *'Git Repositories'* tab. To link a repository click on the middle folder icon of the options in the *`Git Repositories`* tab, which should be something like "Clone Git Repository". In the top box, enter the URL of the repository (e.g. https://github.com/FRC2832/Robot_2017), which should also be available to copy from the browser address bar when the *`Code`* tab of GitHub repository is selected. Click "Next".
 
 Select the branches you want to copy locally, probably just "master" to start, unless you are working on the other branches.  Click "Next".
 
 Use default options in final page of pop-up and click "Finish".
-
-You can also log into your GitHub account and store the account in Eclipse at the bottom of this page if you choose, you don't have to now, but you will when you commit for the first time. **(Note by Mr. Zobel: I don't understand this sentence.)**
 
 Finally, to copy this into Package Manager, right click on the Project, (Robot_2017), and click on "Import Project", then make sure Robot_2017 is checked and "Import Existing Project", then it should be in the Package Explorer tab.
 
@@ -136,7 +134,7 @@ Team 2832 currently used the Command-Based Programming model. [The detailed FRC 
 ###Base Classes
 Note - the links may not work if the code has not been created yet.
 
-[Robot.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2017/Robot.java): The "main" class for the robot. Contains initiation and periodic functions. If you want something to always happen at the start of teleop/autonomous/robot boot, it goes here.
+[Robot.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2016/Robot.java): The "main" class for the robot. Contains initiation and periodic functions. If you want something to always happen at the start of teleop/autonomous/robot boot, it goes here.
 
 [RobotMap.java](https://github.com/FRC2832/Robot_2016/blob/master/src/org/usfirst/frc2832/Robot_2017/RobotMap.java): The "map" of all of the robot's hardware components. When we are adding a new wheel, sensor, etc. to the robot we need to instantiate it in this class. Making these components public allows us to access them via `RobotMap.componentName`.
 
