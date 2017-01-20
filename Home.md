@@ -174,7 +174,7 @@ protected void interrupted() {
 }
 ```
 <a name="sd">
-#The Dashbaord
+#The Dashboard
 The Dashboard is the interface anyone operating the robot will use alongside the Driver Station. The Driver Station provides very broad operation (On/Off) and debugging (is it connected? is a gamepad plugged in?). But most importantly, it is fixed. We can't change the driver station. However, the dashboard is where we can add everything we want: images, labels, indicators, camera feeds, radio buttons, etc.
 
 There are two types of java dashboards, the Smart Dashboard, and the SFX Dashboard. These are both accessed in code the same way, that is, our code shouldn't change depending on either one we do. To output to the Smartdashboard use a method like `SmartDashboard.putNumber("MyNumber", 5);`. There is also putString, putData, etc. The general parameters are `(name, value)`. For commands, use `SmartDashboard.putData("Shoot", new Shoot());`. 
