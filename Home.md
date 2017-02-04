@@ -48,14 +48,6 @@ From within Eclipse it is possible to access help explaining the functions and s
 # Using GitHub
 
 The GitHub website is fairly self-explanatory, but there are some things you should know:
-## Issues
-The issues tab (To the right of the Code tab) contains issues. "Issues" is a catch-all term for bugs, enhancements, suggestions, to-dos, and discussion.
-
-We have not determined our use for the GitHub Issues tracking, but feel free to take a look.  It could be a way to record work assignments and progress.
-
-If you have an idea for something cool or notice a bug, feel free to create an issue. Just be descriptive in writing about it. Issues can also in theory be made if there is a problem with this wiki. (A page is confusing, or seems to be missing stuff, and you don't know how to fix it). Although it may be better in this case to simply talk to someone about getting it fixed.
-
-Finally, if you see an issue and you want to help but don't know how, please ask someone else and they should be glad to help you learn!
 
 ## Using GitHub in Eclipse
 NOTE: This wiki does not endorse the GitHub client, although you can feel free to use it if it pleases you. All you need is Eclipse.
@@ -78,6 +70,14 @@ The repository branch [master] should now appear in *`Git Repositories`*. What y
 
 When you have finished your edits (and tested successfully!), you need to do three things eventually: commit, pull/fetch and push. Commit saves changes to your local version of the repository. A "Fetch" or "Pull", available from the Right-Click menu in Git Repositories over the highest-level file, updates the local copy with any new changes in the online version before you try to save yours, in case there are conflicts. It should make you fetch before committing, but it is still good practice to do it yourself.  Pushing then syncs the local changes into GitHub. 
 
+## Issues
+The issues tab (To the right of the Code tab) contains issues. "Issues" is a catch-all term for bugs, enhancements, suggestions, to-dos, and discussion.
+
+We have not determined our use for the GitHub Issues tracking, but feel free to take a look.  It could be a way to record work assignments and progress.
+
+If you have an idea for something cool or notice a bug, feel free to create an issue. Just be descriptive in writing about it. Issues can also in theory be made if there is a problem with this wiki. (A page is confusing, or seems to be missing stuff, and you don't know how to fix it). Although it may be better in this case to simply talk to someone about getting it fixed.
+
+Finally, if you see an issue and you want to help but don't know how, please ask someone else and they should be glad to help you learn!
 
 ***
 <a name="pp">
