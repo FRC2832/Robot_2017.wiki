@@ -1,11 +1,14 @@
-Git Code Management Process/Rules/Tips
+#Git Code Management Process/Rules/Tips
 
-Eclipe Neon with the Windows install put programs into everyone's User folder, which has caused numerous issues with code and library conflicts.
+Eclipse Neon with the Windows install ends up under everyone's User folder, which has caused numerous issues with code and library conflicts.
 
-HEre are some tips:
+Here are some possible tips I've heard
 * Only push files you change
-* Pull before you push
 * Limit what you pull?  How?
+
+We've always said "Pull before you push" but that hasn't been sufficient so far this year.
+
+Mr. Carmain changes on Feb 3: I'm going to try to push an update also that will remove the class/jar build object from Git (to help mitigate all the git pull issues we have been having).  Which this change, we might have to get better at restarting Eclipse after pulling the code (Eclipse autopulls your jars from the WpiLib folder into your project folders on Eclipse initialization)
 
 Editing and Committing and Pushing
 
